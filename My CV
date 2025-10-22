@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Ibrahim Hamadi | Oral & Maxillofacial Surgeon</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #0070f3;
+    }
+    h2 {
+      color: #0070f3;
+      border-bottom: 2px solid #0070f3;
+      padding-bottom: 5px;
+    }
+    .contact {
+      text-align: center;
+      margin-top: 20px;
+    }
+    a {
+      color: #0070f3;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Dr. Ibrahim Hamadi</h1>
+    <p><strong>Oral & Maxillofacial Surgeon</strong><br>
+       Sana’a, Yemen</p>
+
+    <h2>About Me</h2>
+    <p>I am an Oral and Maxillofacial Surgeon with a passion for advanced surgical techniques, dental implantology, and facial aesthetics. I am dedicated to improving patient outcomes through evidence-based practice and continuous professional development.</p>
+
+    <h2>Education & Qualifications</h2>
+    <ul>
+      <li>Doctorate in Oral and Maxillofacial Surgery</li>
+      <li>Master’s Degree in Oral Surgery</li>
+      <li>Bachelor of Dental Surgery (BDS)</li>
+    </ul>
+
+    <h2>Professional Interests</h2>
+    <ul>
+      <li>Facial trauma and reconstruction</li>
+      <li>Dental implants and bone grafting</li>
+      <li>Oral pathology and minor oral surgery</li>
+      <li>Esthetic and reconstructive surgery</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email: <a href="mailto:dr.ibrahim.hamadi@example.com">dr.ibrahim.hamadi@example.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/dr-ibrahim-hamadi">linkedin.com/in/dr-ibrahim-hamadi</a></p>
+    </div>
+  </div>
+</body>
+</html>
